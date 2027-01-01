@@ -1,6 +1,6 @@
 cask "littmann" do
-  version "0.2.2"
-  sha256 "3dd1725c50e362eed944055f3716baece7142baf6473794f398325b07ddab04e"
+  version "0.2.3"
+  sha256 "331dde82494d93a943a090c3fecf72e635d447f15677e7b80927a0fde9669aaa"
 
   url "https://littmann.dev/download/#{version}/littmann.dmg"
   name "Littmann"
