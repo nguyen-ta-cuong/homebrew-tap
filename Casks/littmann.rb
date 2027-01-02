@@ -1,6 +1,6 @@
 cask "littmann" do
-  version "0.2.3"
-  sha256 "331dde82494d93a943a090c3fecf72e635d447f15677e7b80927a0fde9669aaa"
+  version "0.3.0"
+  sha256 "9038a77f490869163752d6a2b7fb1aa8b8d5d28415c951d8aace9f499ea9e5e0"
 
   url "https://littmann.dev/download/#{version}/littmann.dmg"
   name "Littmann"
@@ -23,6 +23,8 @@ cask "littmann" do
 
   zap trash: [
     "~/Library/Application Support/Littmann",
+    "~/Library/Caches/Littmann",
+    "~/Library/Caches/littmann-ipatool.lock",
     "~/Library/Preferences/dev.littmann.viewer.plist",
     "~/Library/Saved Application State/dev.littmann.viewer.savedState",
   ]
